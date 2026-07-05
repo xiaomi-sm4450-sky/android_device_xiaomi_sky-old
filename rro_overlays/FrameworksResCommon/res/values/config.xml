@@ -293,4 +293,6 @@
         <item>org.telegram.messenger</item>
         <item>org.thunderdog.challegram</item>
     </string-array>
+
+    <integer name="config_pinnerWebviewPinBytes">20971520</integer>
 </resources>
