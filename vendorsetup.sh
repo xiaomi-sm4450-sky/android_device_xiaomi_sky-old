@@ -17,7 +17,7 @@ git clone https://github.com/xiaomi-sm4450-sky/android_vendor_xiaomi_sky.git -b 
 
 # Clone the firmware source
 echo "Cloning firmware repository..."
-git clone https://codeberg.org/askthekaif/android_vendor_xiaomi_sky-firmware.git -b OS2.0.202.0.VMWINXM vendor/xiaomi/sky-firmware
+git clone https://codeberg.org/askthekaif/android_vendor_xiaomi_sky-firmware.git -b OS2.0.203.0.VMWINXM vendor/xiaomi/sky-firmware
 
 # Clone the dolby repository
 echo "Cloning dolby hardware repository..."
