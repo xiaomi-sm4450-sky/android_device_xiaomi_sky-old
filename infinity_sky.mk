@@ -27,7 +27,7 @@ $(call inherit-product, vendor/xiaomi/sky/sky-vendor.mk)
 TARGET_BOOT_ANIMATION_RES := 1080
 INFINITY_BUILD_TYPE := OFFICIAL
 TARGET_SUPPORTS_BLUR := true
-INFINITY_MAINTAINER := "kAiF"
+INFINITY_MAINTAINER := "Purvesh"
 USE_MOTO_CALCULATOR := true
 WITH_GAPPS := true
 
